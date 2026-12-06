@@ -1,0 +1,123 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Ink",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#FBFBFA",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#F0EFEC",
+					"name": "Surface",
+					"slug": "base-2"
+				},
+				{
+					"color": "#1C1C1C",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#3A3A38",
+					"name": "Soft Contrast",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#55534F",
+					"name": "Muted",
+					"slug": "muted"
+				},
+				{
+					"color": "#67655F",
+					"name": "Subtle",
+					"slug": "subtle"
+				},
+				{
+					"color": "#DEDCD7",
+					"name": "Border",
+					"slug": "border"
+				},
+				{
+					"color": "#6386BF",
+					"name": "Primary",
+					"slug": "primary"
+				},
+				{
+					"color": "#1C1C1C",
+					"name": "Primary Dark",
+					"slug": "primary-dark"
+				},
+				{
+					"color": "#2F5BB7",
+					"name": "Accent",
+					"slug": "accent"
+				}
+			]
+		},
+		"custom": {
+			"radius": {
+				"small": "0.125rem",
+				"medium": "0.25rem",
+				"large": "0.375rem",
+				"x-large": "0.5rem"
+			},
+			"shadow": {
+				"card-hover": "0 6px 18px -8px color-mix(in srgb, var(--wp--preset--color--contrast) 18%, transparent)"
+			}
+		},
+		"shadow": {
+			"presets": [
+				{
+					"name": "Soft",
+					"slug": "soft",
+					"shadow": "0 10px 30px -10px color-mix(in srgb, var(--wp--preset--color--contrast) 18%, transparent)"
+				},
+				{
+					"name": "Large",
+					"slug": "large",
+					"shadow": "0 25px 50px -12px color-mix(in srgb, var(--wp--preset--color--contrast) 25%, transparent)"
+				},
+				{
+					"name": "Glow",
+					"slug": "glow",
+					"shadow": "0 10px 25px -5px color-mix(in srgb, var(--wp--preset--color--primary) 30%, transparent)"
+				}
+			]
+		}
+	},
+	"styles": {
+		"blocks": {
+			"core/code": {
+				"color": {
+					"background": "#1C1C1C",
+					"text": "#F2DE7A"
+				},
+				"border": {
+					"color": "#3A3A38"
+				},
+				"typography": {
+					"fontFamily": "var:preset|font-family|jetbrains-mono"
+				}
+			},
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|jetbrains-mono",
+					"fontWeight": "700",
+					"letterSpacing": "-0.02em"
+				}
+			}
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|jetbrains-mono",
+					"fontWeight": "700",
+					"letterSpacing": "-0.02em"
+				}
+			}
+		}
+	}
+}

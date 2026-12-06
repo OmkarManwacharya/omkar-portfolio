@@ -1,0 +1,98 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Light",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#FAF9F7",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#F2F0EC",
+					"name": "Surface",
+					"slug": "base-2"
+				},
+				{
+					"color": "#1A1A1A",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#3D3D3D",
+					"name": "Soft Contrast",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#5C5C5C",
+					"name": "Muted",
+					"slug": "muted"
+				},
+				{
+					"color": "#6B6863",
+					"name": "Subtle",
+					"slug": "subtle"
+				},
+				{
+					"color": "#E3E0DA",
+					"name": "Border",
+					"slug": "border"
+				},
+				{
+					"color": "#6A87C7",
+					"name": "Primary",
+					"slug": "primary"
+				},
+				{
+					"color": "#3A58A0",
+					"name": "Primary Dark",
+					"slug": "primary-dark"
+				},
+				{
+					"color": "#3A5BA0",
+					"name": "Accent",
+					"slug": "accent"
+				}
+			]
+		},
+		"custom": {
+			"shadow": {
+				"card-hover": "0 6px 18px -8px color-mix(in srgb, var(--wp--preset--color--contrast) 18%, transparent)"
+			}
+		},
+		"shadow": {
+			"presets": [
+				{
+					"name": "Soft",
+					"slug": "soft",
+					"shadow": "0 10px 30px -10px color-mix(in srgb, var(--wp--preset--color--contrast) 18%, transparent)"
+				},
+				{
+					"name": "Large",
+					"slug": "large",
+					"shadow": "0 25px 50px -12px color-mix(in srgb, var(--wp--preset--color--contrast) 25%, transparent)"
+				},
+				{
+					"name": "Glow",
+					"slug": "glow",
+					"shadow": "0 10px 25px -5px color-mix(in srgb, var(--wp--preset--color--primary) 30%, transparent)"
+				}
+			]
+		}
+	},
+	"styles": {
+		"blocks": {
+			"core/code": {
+				"color": {
+					"background": "#22252B",
+					"text": "#B8C7EE"
+				},
+				"border": {
+					"color": "#33373F"
+				}
+			}
+		}
+	}
+}
